@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Break-Even Win Rate and Risk-Reward, Explained</title>
+<meta name="description" content="Work out the win rate a trade needs from its risk-reward ratio, with a table, the formula including costs, and why a high win rate can still lose money.">
+<link rel="canonical" href="https://pretendle.com/break-even-win-rate.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pretendle">
+<meta property="og:title" content="Break-Even Win Rate and Risk-Reward, Explained">
+<meta property="og:description" content="Work out the win rate a trade needs from its risk-reward ratio, with a table, the formula including costs, and why a high win rate can still lose money.">
+<meta property="og:image" content="https://pretendle.com/desk.jpg">
+<meta property="og:url" content="https://pretendle.com/break-even-win-rate.html">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What win rate do you need to break even?","description":"Work out the win rate a trade needs from its risk-reward ratio, with a table, the formula including costs, and why a high win rate can still lose money.","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://pretendle.com/desk.jpg","author":{"@type":"Organization","name":"Pretendle","url":"https://pretendle.com/"},"mainEntityOfPage":"https://pretendle.com/break-even-win-rate.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pretendle","item":"https://pretendle.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://pretendle.com/guides.html"},{"@type":"ListItem","position":3,"name":"What win rate do you need to break even?","item":"https://pretendle.com/break-even-win-rate.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="./">Pretendle</a><nav><a href="guides.html">Guides</a><a href="./">The app</a></nav></header>
+<main>
+<article>
+<h1>What win rate do you need to break even?</h1>
+<p>It depends on how big your wins are compared with your losses. If a win makes twice what a loss takes, you need to win about 33% of the time. If they are the same size, you need 50%, before costs.</p><div class="scroll"><table><thead><tr><th scope="col">Win compared with loss</th><th scope="col">Win rate to break even, before costs</th></tr></thead><tbody><tr><th scope="row">Half the size</th><td>66.7%</td></tr><tr><th scope="row">Same size</th><td>50%</td></tr><tr><th scope="row">1.5 times</th><td>40%</td></tr><tr><th scope="row">2 times</th><td>33.3%</td></tr><tr><th scope="row">3 times</th><td>25%</td></tr></tbody></table></div><p class="formula">Break-even win rate = 1 ÷ (1 + win size ÷ loss size)</p><h2>Where the number comes from</h2><p>Buy at $40 with a stop at $20 and a target at $70. You risk $20 to make $30, so a win is 1.5 times a loss. Two wins make $60. Three losses take $60. Two wins in five trades is 40%, and you end up exactly even.</p><figure><svg viewBox="0 0 420 220" role="img" aria-label="Simulated example. Compare the distance up to the target with the distance down to the stop."><line class="level" x1="8" x2="290" y1="16" y2="16"/><text x="298" y="21">Target $70</text><line class="level" x1="8" x2="290" y1="128.8" y2="128.8"/><text x="298" y="133.8">Entry $40</text><line class="level" x1="8" x2="290" y1="204" y2="204"/><text x="298" y="209">Stop $20</text><g class="up"><line x1="145" x2="145" y1="83.7" y2="151.4"/><rect x="130" width="30" y="106.2" height="22.6"/></g></svg><figcaption>Simulated example. Compare the distance up to the target with the distance down to the stop.</figcaption></figure><h2>Add the costs</h2><p>Every trade also pays costs such as the <a href="bid-ask-spread.html">spread</a>. Write the cost as a share of what you risk, and the formula becomes:</p><p class="formula">(1 + cost) ÷ (1 + win size)</p><p>With wins of 1.5 times risk and costs of 0.1 times risk, that is 1.1 ÷ 2.5 = 44%. The costs raised the bar from 40% to 44%.</p><h2>A high win rate can still lose</h2><p>Say someone wins 80% of their trades. Each win makes $20 and each loss takes $100. Over ten trades they make 8 × $20 = $160 and lose 2 × $100 = $200. They are down $40. A win rate means little until you know the size of the wins and losses.</p><h2>Why not just aim further away?</h2><p>A target twice as far away needs fewer wins, but the price may also reach it less often. Changing the ratio does not create an advantage by itself. These sums also assume you get out exactly at your stop or target, which does not always happen.</p>
+</article>
+<aside><h2>Practice this with pretend money</h2><p>Pretendle is a free trading simulator for Windows, with simulated prices, a coach that explains the chart, and 40 lessons that start at zero.</p><a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a><p class="small">159 MB. 64-bit Windows 10 or 11. <a href="./">See what it looks like</a></p></aside>
+<section><h2>Read next</h2><ul class="guides"><li><a href="position-size.html">How to work out position size</a><p>How many shares fit the loss you can accept.</p></li><li><a href="do-day-traders-make-money.html">Do day traders make money?</a><p>What studies from Brazil, Taiwan and Europe found.</p></li><li><a href="bid-ask-spread.html">What is the bid-ask spread?</a><p>Why buying and selling straight away loses money.</p></li></ul></section>
+</main>
+<footer><p>For learning only, not financial advice. Prices in the examples are made up. This site has no ads or cookies. <a href="privacy.html">Privacy</a></p></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "992315c8fa654b4494ec4c4e5f49a552"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

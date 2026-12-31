@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>What Is ATR? Average True Range Made Simple</title>
+<meta name="description" content="ATR measures how much a price usually moves in one candle. Learn how true range handles gaps, how the average is worked out and how traders use it.">
+<link rel="canonical" href="https://pretendle.com/what-is-atr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pretendle">
+<meta property="og:title" content="What Is ATR? Average True Range Made Simple">
+<meta property="og:description" content="ATR measures how much a price usually moves in one candle. Learn how true range handles gaps, how the average is worked out and how traders use it.">
+<meta property="og:image" content="https://pretendle.com/desk.jpg">
+<meta property="og:url" content="https://pretendle.com/what-is-atr.html">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What is ATR (average true range)?","description":"ATR measures how much a price usually moves in one candle. Learn how true range handles gaps, how the average is worked out and how traders use it.","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://pretendle.com/desk.jpg","author":{"@type":"Organization","name":"Pretendle","url":"https://pretendle.com/"},"mainEntityOfPage":"https://pretendle.com/what-is-atr.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pretendle","item":"https://pretendle.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://pretendle.com/guides.html"},{"@type":"ListItem","position":3,"name":"What is ATR (average true range)?","item":"https://pretendle.com/what-is-atr.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="./">Pretendle</a><nav><a href="guides.html">Guides</a><a href="./">The app</a></nav></header>
+<main>
+<article>
+<h1>What is ATR (average true range)?</h1>
+<p>ATR stands for average true range. It tells you how far a price has typically moved per candle lately. It says nothing about direction: a high ATR means big moves, up or down.</p><h2>True range</h2><p>For most candles, true range is just the high minus the low. If the price <a href="what-is-a-price-gap.html">jumped</a> from the previous close, the jump counts too.</p><p class="formula">True range = higher of (high, previous close) - lower of (low, previous close)</p><p>A share closed at $47. The next day it trades between $50 and $52. The candle is only $2 tall, but the true range is $52 - $47 = $5.</p><h2>The average</h2><p>A common setting is 14 candles. The first value is a plain average. After that, each new true range moves the old value 1/14 of the way toward it.</p>
+<p>If ATR is $2.00 and the new true range is $5.00, the new ATR is 2 + (5 - 2) ÷ 14, or about $2.21. One big candle moves it only a little.</p><h2>How people use it</h2><ul><li><b>To place a stop.</b> A stop closer than a normal move can be hit by ordinary movement. ATR cannot tell you how likely that is.</li><li><b>To choose a size.</b> When moves get bigger, a wider stop means <a href="position-size.html">fewer shares</a> for the same planned loss.</li><li><b>To compare candles.</b> A $3 candle is large if ATR is $1 and small if ATR is $6.</li></ul><h2>Limits</h2><p>ATR looks backward, so it cannot warn you of a sudden jump. It is also in the same units as the price, so an ATR of $2 is large for a $20 share and small for a $500 one. Divide by the price to compare them: 10% against 0.4%.</p>
+</article>
+<aside><h2>Practice this with pretend money</h2><p>Pretendle is a free trading simulator for Windows, with simulated prices, a coach that explains the chart, and 40 lessons that start at zero.</p><a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a><p class="small">159 MB. 64-bit Windows 10 or 11. <a href="./">See what it looks like</a></p></aside>
+<section><h2>Read next</h2><ul class="guides"><li><a href="market-volatility.html">What is market volatility?</a><p>Calm and jumpy markets, and how to adjust for them.</p></li><li><a href="position-size.html">How to work out position size</a><p>How many shares fit the loss you can accept.</p></li><li><a href="trailing-stop-loss.html">How a trailing stop works</a><p>A stop that follows the price, and what it costs you.</p></li></ul></section>
+</main>
+<footer><p>For learning only, not financial advice. Prices in the examples are made up. This site has no ads or cookies. <a href="privacy.html">Privacy</a></p></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "992315c8fa654b4494ec4c4e5f49a552"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

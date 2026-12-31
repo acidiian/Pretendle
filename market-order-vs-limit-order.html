@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Market Order vs Limit Order vs Stop Order</title>
+<meta name="description" content="The difference between market, limit and stop orders in plain words: what each one promises, what it does not, and an example of each.">
+<link rel="canonical" href="https://pretendle.com/market-order-vs-limit-order.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pretendle">
+<meta property="og:title" content="Market Order vs Limit Order vs Stop Order">
+<meta property="og:description" content="The difference between market, limit and stop orders in plain words: what each one promises, what it does not, and an example of each.">
+<meta property="og:image" content="https://pretendle.com/desk.jpg">
+<meta property="og:url" content="https://pretendle.com/market-order-vs-limit-order.html">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Market, limit and stop orders","description":"The difference between market, limit and stop orders in plain words: what each one promises, what it does not, and an example of each.","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://pretendle.com/desk.jpg","author":{"@type":"Organization","name":"Pretendle","url":"https://pretendle.com/"},"mainEntityOfPage":"https://pretendle.com/market-order-vs-limit-order.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pretendle","item":"https://pretendle.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://pretendle.com/guides.html"},{"@type":"ListItem","position":3,"name":"Market, limit and stop orders","item":"https://pretendle.com/market-order-vs-limit-order.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="./">Pretendle</a><nav><a href="guides.html">Guides</a><a href="./">The app</a></nav></header>
+<main>
+<article>
+<h1>Market, limit and stop orders</h1>
+<p>A <b>market order</b> tries to trade right away at whatever price is available. A <b>limit order</b> trades only at your price or better. A <b>stop order</b> waits until the price reaches a level you chose, and then becomes a market order.</p><div class="scroll"><table><thead><tr><th scope="col">Order</th><th scope="col">You control</th><th scope="col">You do not control</th></tr></thead><tbody><tr><th scope="row">Market</th><td>When you try to trade</td><td>The exact price</td></tr><tr><th scope="row">Limit</th><td>The worst price you accept</td><td>Whether it trades at all</td></tr><tr><th scope="row">Stop</th><td>The level that sets it off</td><td>The price you get afterwards</td></tr></tbody></table></div><h2>Market order: now</h2><p>You click buy while the ask is $40. By the time the order trades, the ask is $40.05, so you pay 5 cents more a share than you expected. That difference is called <b>slippage</b>. It tends to matter most when prices move fast.</p><h2>Limit order: my price or better</h2><p>The ask is $40, but you only want to buy at $39. You place a buy limit at $39. If nobody sells to you at $39 or less, you do not buy. If the ask suddenly drops to $38, you can get the better price.</p><figure><svg viewBox="0 0 420 220" role="img" aria-label="Simulated example. The price jumped below the limit, so the purchase was cheaper than the limit."><line class="level" x1="8" x2="290" y1="31.7" y2="31.7"/><text x="298" y="36.7">Ask was $40</text><line class="level" x1="8" x2="290" y1="110" y2="110"/><text x="298" y="115">Limit $39</text><line class="level" x1="8" x2="290" y1="188.3" y2="188.3"/><text x="298" y="193.3">Bought at $38</text><g class="down"><line x1="89" x2="89" y1="16" y2="83.9"/><rect x="74" width="30" y="31.7" height="36.5"/></g><g class="down"><line x1="145" x2="145" y1="52.6" y2="104.8"/><rect x="130" width="30" y="68.2" height="26.1"/></g><g class="up"><line x1="201" x2="201" y1="151.8" y2="204"/><rect x="186" width="30" y="167.4" height="20.9"/></g></svg><figcaption>Simulated example. The price jumped below the limit, so the purchase was cheaper than the limit.</figcaption></figure><h2>Stop order: only after it moves</h2><p>The ask is $40 and you want to buy only if the price rises to $41. You place a buy stop at $41. If the price jumps straight to $42, you may buy at about $42, because the stop sets the order off but does not fix the price.</p>
+<p>A stop is also used to get out of a trade that is going wrong. That use has its own guide: <a href="how-stop-loss-orders-work.html">how stop-loss orders work</a>.</p><h2>Which one should you use?</h2><p>Ask what would bother you more: missing the trade, or getting a worse price. A limit order protects the price and risks missing the trade. A market order does the opposite. Brokers differ in the orders they offer and how each one works, so check yours before using real money.</p>
+<h2>Sources</h2>
+<ul class="sources"><li><a href="https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders">Types of Orders</a>, Investor.gov (US Securities and Exchange Commission).</li></ul>
+</article>
+<aside><h2>Practice this with pretend money</h2><p>Pretendle is a free trading simulator for Windows, with simulated prices, a coach that explains the chart, and 40 lessons that start at zero.</p><a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a><p class="small">159 MB. 64-bit Windows 10 or 11. <a href="./">See what it looks like</a></p></aside>
+<section><h2>Read next</h2><ul class="guides"><li><a href="how-stop-loss-orders-work.html">How stop-loss orders work</a><p>Why a stop is a plan, not a guaranteed price.</p></li><li><a href="bid-ask-spread.html">What is the bid-ask spread?</a><p>Why buying and selling straight away loses money.</p></li><li><a href="position-size.html">How to work out position size</a><p>How many shares fit the loss you can accept.</p></li></ul></section>
+</main>
+<footer><p>For learning only, not financial advice. Prices in the examples are made up. This site has no ads or cookies. <a href="privacy.html">Privacy</a></p></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "992315c8fa654b4494ec4c4e5f49a552"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

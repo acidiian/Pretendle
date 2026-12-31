@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>How Many Trades Do You Need to Test a Strategy?</title>
+<meta name="description" content="Thirty trades are usually too few to tell skill from luck. See why, with simple odds and a formula for how uncertain your average result still is.">
+<link rel="canonical" href="https://pretendle.com/how-many-trades-to-test-a-strategy.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pretendle">
+<meta property="og:title" content="How Many Trades Do You Need to Test a Strategy?">
+<meta property="og:description" content="Thirty trades are usually too few to tell skill from luck. See why, with simple odds and a formula for how uncertain your average result still is.">
+<meta property="og:image" content="https://pretendle.com/desk.jpg">
+<meta property="og:url" content="https://pretendle.com/how-many-trades-to-test-a-strategy.html">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How many trades do you need to test a strategy?","description":"Thirty trades are usually too few to tell skill from luck. See why, with simple odds and a formula for how uncertain your average result still is.","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://pretendle.com/desk.jpg","author":{"@type":"Organization","name":"Pretendle","url":"https://pretendle.com/"},"mainEntityOfPage":"https://pretendle.com/how-many-trades-to-test-a-strategy.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pretendle","item":"https://pretendle.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://pretendle.com/guides.html"},{"@type":"ListItem","position":3,"name":"How many trades do you need to test a strategy?","item":"https://pretendle.com/how-many-trades-to-test-a-strategy.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="./">Pretendle</a><nav><a href="guides.html">Guides</a><a href="./">The app</a></nav></header>
+<main>
+<article>
+<h1>How many trades do you need to test a strategy?</h1>
+<p>Usually hundreds, and more than most people expect. There is no magic number. It depends on how much your results vary and how small an advantage you are trying to see.</p><h2>How luck looks like skill</h2><p>Imagine a method with no advantage at all. It wins one time in three, and each win is twice the size of a loss, so it breaks even in the long run. Each trade is independent, so one does not affect the next.</p>
+<p>Over 30 trades, it has about a 28% chance of winning 12 or more. That would show a healthy average gain of 0.2 times the risk per trade, or better, from nothing but luck.</p><h2>Work out your margin</h2><p>Put your results in <a href="what-is-an-r-multiple.html">R</a> and find their average and their standard deviation, which a spreadsheet can do. Then:</p><p class="formula">Margin = 1.96 × standard deviation ÷ √(number of trades)</p><div class="scroll"><table><thead><tr><th scope="col">Trades</th><th scope="col">Margin if the deviation is 1.4R</th></tr></thead><tbody><tr><th scope="row">30</th><td>0.50R</td></tr><tr><th scope="row">100</th><td>0.27R</td></tr><tr><th scope="row">400</th><td>0.14R</td></tr><tr><th scope="row">1,000</th><td>0.09R</td></tr></tbody></table></div><p>If your average is +0.10R over 100 trades, the rough range runs from -0.17R to +0.37R. It includes zero, so you cannot rule out that you have no advantage. To halve the margin, you need four times as many trades.</p><h2>Rules that keep a test fair</h2><ul><li>Choose the number of trades before you start.</li><li>Do not stop early because it looks good.</li><li>Do not change the rule halfway. A changed rule needs a new count.</li><li>Include every trade and every cost.</li></ul><h2>Even a big sample has limits</h2><p>The formula assumes that trades are independent and that the market keeps behaving the same way. Real markets change, so a good record is evidence, not a guarantee.</p>
+</article>
+<aside><h2>Practice this with pretend money</h2><p>Pretendle is a free trading simulator for Windows, with simulated prices, a coach that explains the chart, and 40 lessons that start at zero.</p><a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a><p class="small">159 MB. 64-bit Windows 10 or 11. <a href="./">See what it looks like</a></p></aside>
+<section><h2>Read next</h2><ul class="guides"><li><a href="backtesting-mistakes.html">Backtesting mistakes that make bad ideas look good</a><p>How a useless rule can look great on old prices.</p></li><li><a href="trading-expectancy.html">What is trading expectancy?</a><p>What an average trade is worth, wins and losses together.</p></li><li><a href="trading-journal.html">How to keep a trading journal</a><p>What to write down, and how to learn from it.</p></li></ul></section>
+</main>
+<footer><p>For learning only, not financial advice. Prices in the examples are made up. This site has no ads or cookies. <a href="privacy.html">Privacy</a></p></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "992315c8fa654b4494ec4c4e5f49a552"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

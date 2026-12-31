@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Backtesting Mistakes That Make Bad Strategies Look Good</title>
+<meta name="description" content="A backtest tries a trading rule on old prices. Learn the common mistakes, such as testing too many ideas or using future prices, and how to avoid them.">
+<link rel="canonical" href="https://pretendle.com/backtesting-mistakes.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pretendle">
+<meta property="og:title" content="Backtesting Mistakes That Make Bad Strategies Look Good">
+<meta property="og:description" content="A backtest tries a trading rule on old prices. Learn the common mistakes, such as testing too many ideas or using future prices, and how to avoid them.">
+<meta property="og:image" content="https://pretendle.com/desk.jpg">
+<meta property="og:url" content="https://pretendle.com/backtesting-mistakes.html">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Backtesting mistakes that make bad ideas look good","description":"A backtest tries a trading rule on old prices. Learn the common mistakes, such as testing too many ideas or using future prices, and how to avoid them.","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://pretendle.com/desk.jpg","author":{"@type":"Organization","name":"Pretendle","url":"https://pretendle.com/"},"mainEntityOfPage":"https://pretendle.com/backtesting-mistakes.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pretendle","item":"https://pretendle.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://pretendle.com/guides.html"},{"@type":"ListItem","position":3,"name":"Backtesting mistakes that make bad ideas look good","item":"https://pretendle.com/backtesting-mistakes.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="./">Pretendle</a><nav><a href="guides.html">Guides</a><a href="./">The app</a></nav></header>
+<main>
+<article>
+<h1>Backtesting mistakes that make bad ideas look good</h1>
+<p>Backtesting is trying a trading rule on old prices to see how it would have done. It is useful, and it is very easy to fool yourself with. Most mistakes make the rule look better than it is.</p><h2>1. Trying many ideas and keeping the best</h2><p>Suppose a useless idea has a 5% chance of looking good by luck. Test enough of them and one probably will:</p><div class="scroll"><table><thead><tr><th scope="col">Useless ideas tested</th><th scope="col">Chance that at least one looks good</th></tr></thead><tbody><tr><th scope="row">1</th><td>5%</td></tr><tr><th scope="row">10</th><td>40%</td></tr><tr><th scope="row">20</th><td>64%</td></tr><tr><th scope="row">50</th><td>92%</td></tr></tbody></table></div><p>This assumes the tests are independent. In a well-known study of 7,846 trading rules on the Dow, the best rule looked very strong on later data when judged alone. It no longer stood out once the whole search was counted.</p><h2>2. Fitting the rule to the past</h2><p>If you adjust the settings until the old chart looks perfect, you have described that chart. You have not shown that the rule works on another one.</p><h2>3. Using prices you could not have known</h2><p>A rule that buys at the open because of that day’s close is using the future. So is a test that uses a candle’s final high, low or close to make a decision before that candle had finished.</p><h2>4. Leaving out costs</h2><p>Take off the <a href="bid-ask-spread.html">spread</a>, fees and <a href="what-is-slippage.html">slippage</a>. Many small advantages disappear here.</p><h2>5. Testing only the survivors</h2><p>If you test on companies that are large today, you have left out the ones that failed. The past will look kinder than it was.</p><h2>How to do it better</h2><ul><li>Write the full rule before you test.</li><li>Keep a stretch of data that you never look at while designing.</li><li>Test the final rule on it once.</li><li>Write down how many versions you tried, and tell people.</li><li>Treat a good result as a reason to test more, not as proof.</li></ul>
+<h2>Sources</h2>
+<ul class="sources"><li><a href="https://bashtage.github.io/kevinsheppard.com/files/teaching/mfe/advanced-econometrics/Sullivan_Timmermann_White.pdf">Sullivan, Timmermann and White, 1999</a>. Daily index data and simple rules.</li></ul>
+</article>
+<aside><h2>Practice this with pretend money</h2><p>Pretendle is a free trading simulator for Windows, with simulated prices, a coach that explains the chart, and 40 lessons that start at zero.</p><a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a><p class="small">159 MB. 64-bit Windows 10 or 11. <a href="./">See what it looks like</a></p></aside>
+<section><h2>Read next</h2><ul class="guides"><li><a href="how-many-trades-to-test-a-strategy.html">How many trades do you need to test a strategy?</a><p>Why 30 good trades can still be luck.</p></li><li><a href="do-candlestick-patterns-work.html">Do candlestick patterns work?</a><p>Four studies, for and against.</p></li><li><a href="trading-expectancy.html">What is trading expectancy?</a><p>What an average trade is worth, wins and losses together.</p></li></ul></section>
+</main>
+<footer><p>For learning only, not financial advice. Prices in the examples are made up. This site has no ads or cookies. <a href="privacy.html">Privacy</a></p></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "992315c8fa654b4494ec4c4e5f49a552"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

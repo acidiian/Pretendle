@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Moving Averages for Beginners: SMA vs EMA</title>
+<meta name="description" content="A moving average smooths a price into a line. See how simple and exponential averages are worked out, why they lag, and what crossovers can and cannot tell you.">
+<link rel="canonical" href="https://pretendle.com/moving-averages.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pretendle">
+<meta property="og:title" content="Moving Averages for Beginners: SMA vs EMA">
+<meta property="og:description" content="A moving average smooths a price into a line. See how simple and exponential averages are worked out, why they lag, and what crossovers can and cannot tell you.">
+<meta property="og:image" content="https://pretendle.com/desk.jpg">
+<meta property="og:url" content="https://pretendle.com/moving-averages.html">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How moving averages work","description":"A moving average smooths a price into a line. See how simple and exponential averages are worked out, why they lag, and what crossovers can and cannot tell you.","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://pretendle.com/desk.jpg","author":{"@type":"Organization","name":"Pretendle","url":"https://pretendle.com/"},"mainEntityOfPage":"https://pretendle.com/moving-averages.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pretendle","item":"https://pretendle.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://pretendle.com/guides.html"},{"@type":"ListItem","position":3,"name":"How moving averages work","item":"https://pretendle.com/moving-averages.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="./">Pretendle</a><nav><a href="guides.html">Guides</a><a href="./">The app</a></nav></header>
+<main>
+<article>
+<h1>How moving averages work</h1>
+<p>A moving average is the average of recent prices, worked out again after every candle. It turns a jumpy chart into a smoother line, so the general direction is easier to see.</p><h2>Simple moving average (SMA)</h2><p>Add the last few closing prices and divide by how many there are. With closes of 10, 11, 12, 13 and 14, the 5-candle average is 60 ÷ 5 = 12.</p>
+<p>If the next close is 20, the oldest price drops out. The new average is (11 + 12 + 13 + 14 + 20) ÷ 5 = 14.</p><h2>Exponential moving average (EMA)</h2><p>An EMA gives more weight to recent prices. After each close it moves part of the way toward the new price:</p><p class="formula">New EMA = old EMA + (close - old EMA) × 2 ÷ (number of candles + 1)</p><p>For 5 candles, that part is 2 ÷ 6, or one third. From an old value of 12 and a close of 20, the EMA rises by 8 ÷ 3 to about 14.67. The EMA reacted more than the SMA to the same jump.</p><h2>Why they are always late</h2><p>An average is built from prices that have already happened. By the time it turns, part of the move is over. A longer average, such as 50 candles, is smoother and later. A shorter one, such as 20, reacts faster, and can change direction more often when prices are jumpy.</p><h2>What about crossovers?</h2><p>Some people buy when a short average crosses above a long one. In a range, the lines can cross back and forth many times, and each crossing would cost a trade. An old chart makes the good crossings easy to see, because you already know what came next.</p><h2>Be careful with “best settings”</h2><p>Researchers looked at 7,846 trading rules on the Dow. The best one looked very strong on later data when judged alone, but no longer stood out once the search through all the rules was counted. The same can happen when you try many settings and keep the winner. See <a href="backtesting-mistakes.html">backtesting mistakes</a>.</p>
+<h2>Sources</h2>
+<ul class="sources"><li><a href="https://bashtage.github.io/kevinsheppard.com/files/teaching/mfe/advanced-econometrics/Sullivan_Timmermann_White.pdf">Sullivan, Timmermann and White, 1999</a>. Daily index data and simple rules.</li></ul>
+</article>
+<aside><h2>Practice this with pretend money</h2><p>Pretendle is a free trading simulator for Windows, with simulated prices, a coach that explains the chart, and 40 lessons that start at zero.</p><a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a><p class="small">159 MB. 64-bit Windows 10 or 11. <a href="./">See what it looks like</a></p></aside>
+<section><h2>Read next</h2><ul class="guides"><li><a href="uptrend-downtrend-range.html">How to tell an uptrend, a downtrend and a range</a><p>Use the turning points to name what a chart has done.</p></li><li><a href="backtesting-mistakes.html">Backtesting mistakes that make bad ideas look good</a><p>How a useless rule can look great on old prices.</p></li><li><a href="what-is-atr.html">What is ATR (average true range)?</a><p>A measure of how much a price usually moves.</p></li></ul></section>
+</main>
+<footer><p>For learning only, not financial advice. Prices in the examples are made up. This site has no ads or cookies. <a href="privacy.html">Privacy</a></p></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "992315c8fa654b4494ec4c4e5f49a552"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

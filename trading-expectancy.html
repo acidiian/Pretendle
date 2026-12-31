@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Trading Expectancy: Formula and Examples</title>
+<meta name="description" content="Expectancy is the average result per trade. See the formula, two examples where the lower win rate does better, and why your own figure is only an estimate.">
+<link rel="canonical" href="https://pretendle.com/trading-expectancy.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pretendle">
+<meta property="og:title" content="Trading Expectancy: Formula and Examples">
+<meta property="og:description" content="Expectancy is the average result per trade. See the formula, two examples where the lower win rate does better, and why your own figure is only an estimate.">
+<meta property="og:image" content="https://pretendle.com/desk.jpg">
+<meta property="og:url" content="https://pretendle.com/trading-expectancy.html">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What is trading expectancy?","description":"Expectancy is the average result per trade. See the formula, two examples where the lower win rate does better, and why your own figure is only an estimate.","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://pretendle.com/desk.jpg","author":{"@type":"Organization","name":"Pretendle","url":"https://pretendle.com/"},"mainEntityOfPage":"https://pretendle.com/trading-expectancy.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pretendle","item":"https://pretendle.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://pretendle.com/guides.html"},{"@type":"ListItem","position":3,"name":"What is trading expectancy?","item":"https://pretendle.com/trading-expectancy.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="./">Pretendle</a><nav><a href="guides.html">Guides</a><a href="./">The app</a></nav></header>
+<main>
+<article>
+<h1>What is trading expectancy?</h1>
+<p>Expectancy is how much you make or lose per trade on average, counting wins, losses and costs. If it is above zero, the method made money over those trades. If it is below zero and stays there, more trades mean a bigger expected loss.</p><p class="formula">Expectancy = (win rate × average win) - (loss rate × average loss)</p><h2>Two traders</h2><div class="scroll"><table><thead><tr><th scope="col"></th><th scope="col">Trader A</th><th scope="col">Trader B</th></tr></thead><tbody><tr><th scope="row">Win rate</th><td>70%</td><td>40%</td></tr><tr><th scope="row">Average win</th><td>$40</td><td>$150</td></tr><tr><th scope="row">Average loss</th><td>$100</td><td>$80</td></tr><tr><th scope="row">Expectancy</th><td>-$2 a trade</td><td>+$12 a trade</td></tr></tbody></table></div><p>For trader A: 0.7 × $40 = $28, minus 0.3 × $100 = $30, which is -$2. For trader B: 0.4 × $150 = $60, minus 0.6 × $80 = $48, which is +$12.</p>
+<p>Trader A wins far more often and still loses money.</p><h2>How to work out your own</h2><ul><li>List every closed trade, after costs.</li><li>Add up all the results, with losses as minus numbers.</li><li>Divide by the number of trades, including any that ended even.</li></ul><p>It works in dollars or in <a href="what-is-an-r-multiple.html">R</a>. R is better if your trades were different sizes.</p><h2>It is only an estimate</h2><p>Your past average is not a fixed fact about your method. Over a few trades it is mostly luck. See <a href="how-many-trades-to-test-a-strategy.html">how many trades you need</a> before trusting it.</p><h2>Bigger trades do not fix it</h2><p>If each trade loses 2% of what you risk on average, risking twice as much doubles the average loss.</p>
+</article>
+<aside><h2>Practice this with pretend money</h2><p>Pretendle is a free trading simulator for Windows, with simulated prices, a coach that explains the chart, and 40 lessons that start at zero.</p><a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a><p class="small">159 MB. 64-bit Windows 10 or 11. <a href="./">See what it looks like</a></p></aside>
+<section><h2>Read next</h2><ul class="guides"><li><a href="how-many-trades-to-test-a-strategy.html">How many trades do you need to test a strategy?</a><p>Why 30 good trades can still be luck.</p></li><li><a href="break-even-win-rate.html">What win rate do you need to break even?</a><p>Why winning most trades can still lose money.</p></li><li><a href="what-is-an-r-multiple.html">What is an R multiple?</a><p>Measure every trade against what you planned to risk.</p></li></ul></section>
+</main>
+<footer><p>For learning only, not financial advice. Prices in the examples are made up. This site has no ads or cookies. <a href="privacy.html">Privacy</a></p></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "992315c8fa654b4494ec4c4e5f49a552"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -5,13 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Pretendle: practice trading with pretend money</title>
-<meta name="description" content="A free Windows app for learning to read candlestick charts with simulated prices and pretend money.">
-<meta property="og:title" content="Pretendle">
+<title>Pretendle: Free Trading Simulator for Beginners (Windows)</title>
+<meta name="description" content="A free trading simulator for Windows. Learn to read candlestick charts and practice trading with pretend money and simulated prices. 40 beginner lessons.">
+<link rel="canonical" href="https://pretendle.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pretendle">
+<meta property="og:title" content="Pretendle: free trading simulator for beginners">
 <meta property="og:description" content="Learn to read candlestick charts with simulated prices and pretend money. Free for Windows.">
 <meta property="og:image" content="https://pretendle.com/desk.jpg">
 <meta property="og:url" content="https://pretendle.com/">
 <link rel="icon" href="favicon.ico">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Pretendle","url":"https://pretendle.com/"}</script>
 <style>
 @font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--bg:#0f1725;--panel:#152033;--line:#2b3c59;--text:#e8eef7;--muted:#9fb0c8;--up:#2cc7a5;--down:#ff7078;--setup:#f3bd55;color-scheme:dark}
@@ -44,6 +48,10 @@ h3{font-size:20px;font-weight:700}
 .levels .d i,.levels .d i::before{background:var(--down)}
 .truth{margin-top:84px;border-block:1px solid var(--line);padding:44px 0}
 .truth p{font-size:clamp(20px,2.2vw,26px);line-height:1.4;max-width:58ch}
+header nav{display:flex;align-items:center;gap:20px;white-space:nowrap;font-size:16px;font-weight:600}
+.reads{list-style:none;padding:0;margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:64px}
+.reads li{border-bottom:1px solid var(--line)}
+.reads a{display:block;padding:14px 0;font-weight:600}
 .steps{padding-left:1.3em;margin-top:26px;max-width:66ch}
 .steps li{padding:0 0 18px 8px}
 .steps li::marker{font-weight:700}
@@ -55,12 +63,12 @@ footer p{max-width:80ch}
 </head>
 <body>
 <div class="wrap">
-<header><span class="brand">Pretendle</span><span class="sim">Simulated prices</span></header>
+<header><span class="brand">Pretendle</span><nav><a href="guides.html">Guides</a><span class="sim">Simulated prices</span></nav></header>
 <main>
 <div class="top">
   <h1>Learn to read the market with pretend money.</h1>
   <div>
-    <p class="lead">Pretendle is a practice trading desk for Windows. The prices keep moving, a coach explains the chart, and none of the money is real.</p>
+    <p class="lead">Pretendle is a free trading simulator for Windows, made for beginners. The prices keep moving, a coach explains the chart, and none of the money is real.</p>
     <a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a>
     <p class="small">Free. 159 MB. Needs 64-bit Windows 10 or 11.</p>
   </div>
@@ -90,7 +98,22 @@ footer p{max-width:80ch}
   </ol>
 </section>
 
-<div class="truth"><p>In a real market, most people who day trade lose money. Pretendle is a safe place to find out why. Doing well here does not show that you would do well with real money.</p></div>
+<div class="truth"><p>Day trading with real money is hard, and few did well in the <a href="do-day-traders-make-money.html">groups researchers have studied</a>. Pretendle is a safe place to find out why. Doing well here does not show that you would do well with real money.</p></div>
+
+<section>
+  <h2>Start learning here, free</h2>
+  <ul class="reads">
+    <li><a href="how-to-read-candlestick-charts.html">How to read candlestick charts</a></li>
+    <li><a href="bid-ask-spread.html">What is the bid-ask spread?</a></li>
+    <li><a href="market-order-vs-limit-order.html">Market, limit and stop orders</a></li>
+    <li><a href="how-stop-loss-orders-work.html">How stop-loss orders work</a></li>
+    <li><a href="position-size.html">How to work out position size</a></li>
+    <li><a href="break-even-win-rate.html">What win rate do you need to break even?</a></li>
+    <li><a href="hammer-and-shooting-star.html">Hammer and shooting star candlesticks</a></li>
+    <li><a href="do-day-traders-make-money.html">Do day traders make money?</a></li>
+    <li><a href="guides.html">See all 38 guides</a></li>
+  </ul>
+</section>
 
 <section>
   <h2>How to install it</h2>
