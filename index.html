@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Pretendle: practice trading with pretend money</title>
+<meta name="description" content="A free Windows app for learning to read candlestick charts with simulated prices and pretend money.">
+<meta property="og:title" content="Pretendle">
+<meta property="og:description" content="Learn to read candlestick charts with simulated prices and pretend money. Free for Windows.">
+<meta property="og:image" content="https://pretendle.com/desk.jpg">
+<meta property="og:url" content="https://pretendle.com/">
+<link rel="icon" href="favicon.ico">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--bg:#0f1725;--panel:#152033;--line:#2b3c59;--text:#e8eef7;--muted:#9fb0c8;--up:#2cc7a5;--down:#ff7078;--setup:#f3bd55;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.55 Archivo,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,ol,ul,figure{margin:0}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid #9cc6ff;outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0}
+.brand{font-size:21px;font-weight:750;font-stretch:112%}
+.sim{color:var(--setup);font-weight:600;font-size:16px}
+.top{padding:56px 0 44px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px 64px;align-items:end}
+h1{font-size:clamp(40px,6.4vw,82px);line-height:1;font-weight:780;font-stretch:118%;letter-spacing:-.025em;text-wrap:balance}
+.lead{color:var(--muted);max-width:44ch}
+.get{display:inline-block;margin-top:22px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;padding:15px 24px;border-radius:8px}
+.get:hover{background:#fff}
+.small{font-size:15px;color:var(--muted);margin-top:12px}
+img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+section{padding:84px 0 0}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.1;font-weight:740;font-stretch:112%;letter-spacing:-.015em;text-wrap:balance;max-width:22ch}
+h3{font-size:20px;font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px 64px;align-items:center}
+.two p{color:var(--muted);margin-top:16px;max-width:52ch}
+.levels{list-style:none;padding:0;margin-top:34px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;align-items:end}
+.levels li{display:flex;flex-direction:column;gap:12px;font-weight:600;font-size:16px;line-height:1.25}
+.levels span{min-height:2.5em}
+.levels i{display:block;width:26px;border-radius:2px;background:var(--up);position:relative;margin:16px 0 12px}
+.levels i::before{content:"";position:absolute;left:12px;width:2px;top:-14px;bottom:-10px;background:var(--up)}
+.levels .d i,.levels .d i::before{background:var(--down)}
+.truth{margin-top:84px;border-block:1px solid var(--line);padding:44px 0}
+.truth p{font-size:clamp(20px,2.2vw,26px);line-height:1.4;max-width:58ch}
+.steps{padding-left:1.3em;margin-top:26px;max-width:66ch}
+.steps li{padding:0 0 18px 8px}
+.steps li::marker{font-weight:700}
+.steps span{color:var(--muted)}
+footer{margin-top:84px;border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:15px}
+footer p{max-width:80ch}
+@media(max-width:820px){.top,.two{grid-template-columns:minmax(0,1fr)}.top{padding-top:28px}.levels{grid-template-columns:minmax(0,1fr);gap:4px}.levels li{flex-direction:row;align-items:center;min-height:44px}.levels span{min-height:0}.levels li>div{width:34px;display:flex;align-items:center}.levels i{height:18px!important;margin:0!important;width:14px}.levels i::before{left:6px;top:-7px;bottom:-7px}section{padding-top:60px}.truth{margin-top:60px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="brand">Pretendle</span><span class="sim">Simulated prices</span></header>
+<main>
+<div class="top">
+  <h1>Learn to read the market with pretend money.</h1>
+  <div>
+    <p class="lead">Pretendle is a practice trading desk for Windows. The prices keep moving, a coach explains the chart, and none of the money is real.</p>
+    <a class="get" href="https://github.com/acidiian/Pretendle/releases/latest/download/Pretendle-for-Windows.zip">Download for Windows</a>
+    <p class="small">Free. 159 MB. Needs 64-bit Windows 10 or 11.</p>
+  </div>
+</div>
+<img src="desk.jpg" width="1500" height="920" alt="The Pretendle desk: six simulated markets on the left, a candlestick chart in the middle, and the order ticket and coach on the right.">
+
+<section class="two">
+  <div>
+    <h2>Lessons that start at zero</h2>
+    <p>Forty short lessons begin with what a price is. They build up to planning a trade, sizing it, and judging whether your results were skill or luck.</p>
+    <p>You move up by making sound decisions, never by making a profit, because a few trades are mostly luck.</p>
+  </div>
+  <img src="lesson.jpg" width="780" height="780" loading="lazy" alt="A Pretendle lesson with an explanation and a labelled candlestick picture.">
+</section>
+
+<section>
+  <h2>Eight levels, each harder than the last</h2>
+  <ol class="levels">
+    <li><div><i style="height:34px"></i></div><span>Money at risk</span></li>
+    <li><div><i style="height:52px"></i></div><span>Orders, stops and size</span></li>
+    <li class="d"><div><i style="height:40px"></i></div><span>Reading candles</span></li>
+    <li><div><i style="height:74px"></i></div><span>Market structure</span></li>
+    <li><div><i style="height:96px"></i></div><span>Patterns as rules</span></li>
+    <li class="d"><div><i style="height:58px"></i></div><span>Plans and self-control</span></li>
+    <li><div><i style="height:118px"></i></div><span>Judging evidence</span></li>
+    <li><div><i style="height:146px"></i></div><span>Independent practice</span></li>
+  </ol>
+</section>
+
+<div class="truth"><p>In a real market, most people who day trade lose money. Pretendle is a safe place to find out why. Doing well here does not show that you would do well with real money.</p></div>
+
+<section>
+  <h2>How to install it</h2>
+  <ol class="steps">
+    <li>Download the zip, right-click it and choose <b>Extract All</b>.</li>
+    <li>Open the new Pretendle folder and double-click <b>Pretendle.exe</b>.</li>
+    <li>Windows may say it protected your PC. <span>The app is not signed by a registered company yet, so Windows does not recognize it. If you are happy to run it, choose <b>More info</b>, then <b>Run anyway</b>.</span></li>
+  </ol>
+  <p class="small">Your practice is saved on your own computer. The app goes online only to look for a new version of itself.</p>
+</section>
+</main>
+<footer><p>All prices in Pretendle are made up by a computer. It is for learning only and is not financial advice. This site has no ads, cookies or tracking of its own.</p></footer>
+</div>
+</body>
+</html>
